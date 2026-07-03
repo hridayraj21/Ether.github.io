@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 1050" role="img" aria-labelledby="title desc">
+  <title id="title">Traditional Ayurvedic preparation with brass vessels and herbs</title>
+  <desc id="desc">A rustic old Ayurvedic still life with brass bowls, clay jars, herbs, roots, powders, and oil on a wooden table.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2f2418"/>
+      <stop offset="0.55" stop-color="#795532"/>
+      <stop offset="1" stop-color="#c09454"/>
+    </linearGradient>
+    <radialGradient id="lamp" cx="78%" cy="27%" r="42%">
+      <stop offset="0" stop-color="#f6d48a" stop-opacity=".9"/>
+      <stop offset=".45" stop-color="#c98233" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#2f2418" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="brass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f3ce74"/>
+      <stop offset=".32" stop-color="#9a641f"/>
+      <stop offset=".68" stop-color="#d8a848"/>
+      <stop offset="1" stop-color="#6d4018"/>
+    </linearGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncA type="table" tableValues="0 .13"/>
+      </feComponentTransfer>
+      <feBlend mode="multiply" in2="SourceGraphic"/>
+    </filter>
+  </defs>
+  <rect width="1800" height="1050" fill="url(#bg)"/>
+  <rect width="1800" height="1050" fill="url(#lamp)"/>
+  <path d="M0 690c230-68 430-72 662-21 222 48 452 45 661-30 179-64 317-78 477-47v458H0z" fill="#4b301e" opacity=".56"/>
+  <path d="M0 735h1800v315H0z" fill="#312116"/>
+  <g opacity=".35" stroke="#936c41" stroke-width="4">
+    <path d="M0 790h1800M0 862h1800M0 943h1800"/>
+    <path d="M236 735v315M627 735v315M1090 735v315M1510 735v315"/>
+  </g>
+  <g transform="translate(160 575)">
+    <ellipse cx="240" cy="176" rx="210" ry="56" fill="#1b120d" opacity=".45"/>
+    <ellipse cx="240" cy="86" rx="214" ry="78" fill="url(#brass)"/>
+    <path d="M40 85c18 96 78 166 200 166s182-70 200-166c-63 48-337 48-400 0z" fill="#a76a26"/>
+    <ellipse cx="240" cy="83" rx="164" ry="46" fill="#352013"/>
+    <ellipse cx="240" cy="78" rx="126" ry="30" fill="#c6842c"/>
+    <path d="M78 97c30 42 91 66 162 66s132-24 162-66" fill="none" stroke="#f2c96a" stroke-width="8" opacity=".42"/>
+  </g>
+  <g transform="translate(515 454)">
+    <ellipse cx="105" cy="300" rx="102" ry="30" fill="#1b120d" opacity=".35"/>
+    <path d="M48 46h114l24 235c-42 30-103 31-160 0z" fill="#6b351a"/>
+    <path d="M65 70h82l18 190c-29 23-73 23-119 0z" fill="#c57a25" opacity=".7"/>
+    <ellipse cx="105" cy="47" rx="62" ry="20" fill="#321b10"/>
+    <rect x="72" y="12" width="66" height="38" rx="15" fill="#5a2f19"/>
+    <ellipse cx="105" cy="13" rx="32" ry="11" fill="#c19a63"/>
+  </g>
+  <g transform="translate(810 430)">
+    <ellipse cx="230" cy="325" rx="250" ry="48" fill="#1b120d" opacity=".35"/>
+    <path d="M106 110c54-78 196-86 259-4 56 74 53 184 13 235-57 72-235 71-292-1-44-55-38-146 20-230z" fill="url(#brass)"/>
+    <ellipse cx="238" cy="105" rx="118" ry="38" fill="#4b2b17"/>
+    <ellipse cx="238" cy="100" rx="82" ry="20" fill="#946222"/>
+    <path d="M180 58c16-48 98-48 116 0" fill="none" stroke="#c58b35" stroke-width="22" stroke-linecap="round"/>
+    <path d="M88 177c-57-5-79 50-31 79 33 20 58 3 73-25M388 177c57-5 79 50 31 79-33 20-58 3-73-25" fill="none" stroke="#9a641f" stroke-width="24" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(1190 640)">
+    <ellipse cx="120" cy="76" rx="132" ry="42" fill="#20140d" opacity=".36"/>
+    <ellipse cx="120" cy="42" rx="128" ry="46" fill="#7b4722"/>
+    <ellipse cx="120" cy="35" rx="100" ry="25" fill="#d09332"/>
+    <g fill="#d7a246">
+      <circle cx="72" cy="30" r="12"/><circle cx="102" cy="22" r="15"/><circle cx="135" cy="34" r="13"/><circle cx="168" cy="24" r="14"/>
+    </g>
+  </g>
+  <g transform="translate(1110 710)" stroke="#476333" stroke-width="10" stroke-linecap="round">
+    <path d="M0 70c85-64 167-92 263-66"/>
+    <path d="M58 43c-16-44 46-67 63-19-23 18-42 24-63 19z" fill="#6f8b44"/>
+    <path d="M141 17c3-55 77-50 76 5-28 10-51 9-76-5z" fill="#7f9b4a"/>
+    <path d="M205 19c31-45 87-10 60 36-30-1-48-13-60-36z" fill="#5f7c3b"/>
+  </g>
+  <g transform="translate(220 770)" fill="none" stroke-linecap="round">
+    <path d="M0 0c108 47 215 38 318-17" stroke="#78974f" stroke-width="12"/>
+    <path d="M88 2c-17-42 50-70 71-16-24 18-47 24-71 16z" fill="#8fae55"/>
+    <path d="M188-18c7-58 82-46 72 9-30 12-51 8-72-9z" fill="#6d8b48"/>
+  </g>
+  <g transform="translate(1330 520)">
+    <path d="M88 184c-16-52-16-98 0-139 12-32 58-32 70 0 16 41 16 87 0 139z" fill="#c57228"/>
+    <ellipse cx="123" cy="184" rx="74" ry="20" fill="#28160d" opacity=".34"/>
+    <path d="M123 45c20 55 20 100 0 139" stroke="#e5a44c" stroke-width="8" opacity=".55"/>
+    <circle cx="123" cy="31" r="28" fill="#f5ce72"/>
+    <path d="M112 31c14-34 30-34 43 0-11 19-28 22-43 0z" fill="#fff0a7"/>
+  </g>
+  <rect width="1800" height="1050" filter="url(#grain)" opacity=".55"/>
+</svg>

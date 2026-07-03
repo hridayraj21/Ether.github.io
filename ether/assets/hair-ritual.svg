@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1100">
+  <rect width="900" height="1100" fill="#334229"/>
+  <path d="M0 745c187-80 386-82 594-5 122 45 224 54 306 27v333H0z" fill="#201a12"/>
+  <g transform="translate(265 250)">
+    <ellipse cx="188" cy="590" rx="170" ry="42" fill="#111" opacity=".35"/>
+    <path d="M96 92h184l42 465c-74 58-177 58-268 0z" fill="#69391e"/>
+    <path d="M124 135h128l30 390c-49 38-115 38-188 0z" fill="#bc762e"/>
+    <ellipse cx="188" cy="92" rx="100" ry="34" fill="#2d1a10"/>
+    <rect x="130" y="28" width="116" height="66" rx="24" fill="#56301c"/>
+  </g>
+  <path d="M95 745c170-124 365-174 586-142" stroke="#779853" stroke-width="16" fill="none" stroke-linecap="round"/>
+  <g fill="#90b563">
+    <ellipse cx="180" cy="696" rx="58" ry="24" transform="rotate(-36 180 696)"/>
+    <ellipse cx="316" cy="640" rx="62" ry="25" transform="rotate(-15 316 640)"/>
+    <ellipse cx="480" cy="614" rx="62" ry="25" transform="rotate(14 480 614)"/>
+    <ellipse cx="632" cy="618" rx="54" ry="22" transform="rotate(34 632 618)"/>
+  </g>
+  <circle cx="735" cy="210" r="140" fill="#d9b15b" opacity=".32"/>
+</svg>
